@@ -20,7 +20,7 @@ Scenario | Descrizione
 **Pre-Condizioni** | -
 **Sequenza di eventi principale** | 1. Il caso d’uso inizia quando viene inserito il file .java in un opportuna cartella                                                                                                                                    1.1 il sistema controlla che il file di testo abbia estensione .java
 \. | 2. Il sistema compila il file .java ottenendo un file .class
-\. | 3. Il sistema chiama il robot Randoop                                                                                                                                                                                                         3.1  il sistema genera test fino a saturazione della copertura                                                                                                                                                      3.2  il sistema organizza per directory i test generati
+\. | 3. Il sistema chiama il robot Randoop                                                                                                    3.1  il sistema genera test fino a saturazione della copertura                                                                          3.2  il sistema organizza per directory i test generati
 \. | 4. Il sistema salva le directory generate in un path predefinito
 \. | 5. Il caso d’uso termina
 **Post-Condizioni** | Il sistema memorizza i file relativi ai test generati localmente
