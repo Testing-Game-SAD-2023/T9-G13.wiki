@@ -16,4 +16,4 @@ L’applicazione deve offrire la funzionalità di generazione dei test su una da
 ### - [Tecnologie utilizzate](https://github.com/Testing-Game-SAD-2023/T9-G13/wiki/Tecnologie-utilizzate)
 ### - [Diagrammi UML](https://github.com/Testing-Game-SAD-2023/T9-G13/wiki/Diagrammi-UML)
 ### - [Descrizione del prototipo](https://github.com/Testing-Game-SAD-2023/T9-G13/wiki/Descrizione-del-prototipo)
-### - [Tabella Kanban]( https://github.com/users/CristianCataldo/projects/1)
+### - [Kanban Board]( https://github.com/users/CristianCataldo/projects/1)
