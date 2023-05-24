@@ -1,5 +1,9 @@
 # Struttura delle directory
-![struttura](https://github.com/Testing-Game-SAD-2023/T9-G13/assets/92084349/3668f047-c6ad-4aeb-b0ae-1eea16f4e62f)
+## Struttura generale 
+![StrutturaGen](https://github.com/Testing-Game-SAD-2023/T9-G13/assets/92366555/96cac26f-9345-4f00-9294-01591ba1014d)
+## Struttura cartella Randoop
+![Struttura](https://github.com/Testing-Game-SAD-2023/T9-G13/assets/92366555/0edd0149-ca44-490b-9dd1-787a7360a50c)
+
 
 # Diagrammi di Sequenza
 ## Diagramma di Sequenza di alto livello
