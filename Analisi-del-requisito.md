@@ -6,7 +6,7 @@ La funzionalità deve:
 - interrompere la generazione automatica di test al raggiungimento della saturazione della copertura
 - memorizzare i test generati raggruppandoli opportunamente in cartelle
 
-##Requisiti non funzionali
+## Requisiti non funzionali
 Il sistema deve:
 - prevedere un opportuna struttura del file system in cui vengono salvati i test generati
 
