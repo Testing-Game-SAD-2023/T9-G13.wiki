@@ -1,9 +1,14 @@
 # Comprensione del requisito
+## Requisiti Funzionali
 La funzionalità deve:
 - prendere in ingresso il file di testo che corrisponde al codice della classe da testare
 - chiamare il generatore automatico Randoop sulla classe ottenuta
 - interrompere la generazione automatica di test al raggiungimento della saturazione della copertura
 - memorizzare i test generati raggruppandoli opportunamente in cartelle
+
+##Requisiti non funzionali
+Il sistema deve:
+- prevedere un opportuna struttura del file system in cui vengono salvati i test generati
 
 # Glossario
  Termine | Descrizione 
